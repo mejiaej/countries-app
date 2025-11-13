@@ -31,11 +31,11 @@ Use: https://restcountries.eu/rest/v2/all to get all the countries
 `$ npm install`
 
 ## Run app
-`$ npm start`
+`$ npm run dev`
 
 ## Run tests
 
-`$ npm test a`
+`$ npm test`
 
 
 
